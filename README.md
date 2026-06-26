@@ -4,11 +4,10 @@ This is a small local reporter for Codex and Claude history files. It reads the
 usage records already saved by the tools, so it does not recalculate tokens from
 conversation text.
 
-Motovation:
+Motivation:
 VS Code Codex extension doesn't expose usage information, however it is stored locally where the sessions themself are stored. This script allows you to inspect that usage and estimate costs for it and Claude as well.
 
 Resources
-
 
 ## Examples
 
